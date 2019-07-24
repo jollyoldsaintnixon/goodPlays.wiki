@@ -2,9 +2,9 @@
 
 ### 1. Hosting on Heroku (Day 1)
 
-### 2. New account creation, login, and guest/demo login (Day 2)
+### 2. User Auth (Day 2)
 
-* Users can sign up, sign in, log out
+* Full User auth features for logging in/out, account creation
 * Users can't use certain features without logging in (leaving reviews, adding games to a game rack)
 
 ### 3. Games (Day 3-4)

@@ -107,3 +107,4 @@
     reviewForm: ["Review body cannot be blank"],
   },
   session: { currentUserId: 2 }
+}
